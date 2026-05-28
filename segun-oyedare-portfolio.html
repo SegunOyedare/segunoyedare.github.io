@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Egbedokun Segun Oyedare — Senior Biomedical & Analytical Instrumentation Engineer specialising in Equipment Asset Management and GMP Documentation. Serving leading FMCG, pharmaceutical, and healthcare organisations across Nigeria.">
+<meta name="keywords" content="Egbedokun Segun Oyedare, Segun Oyedare, Biomedical Engineer Nigeria, Instrumentation Engineer Lagos, HPLC Engineer Nigeria, Equipment Asset Management Nigeria, GMP Calibration Nigeria, Analytical Equipment Nigeria, NBC Unilever Promasidor Engineer, FEH Projects Engineer">
+<meta name="author" content="Egbedokun Segun Oyedare">
+<meta property="og:title" content="Egbedokun Segun Oyedare | Biomedical & Instrumentation Engineer">
+<meta property="og:description" content="Senior engineer delivering precision instrumentation, equipment asset management, and audit-ready documentation across Nigeria's top FMCG, pharmaceutical, and healthcare organisations.">
+<meta property="og:type" content="website">
+<title>Egbedokun Segun Oyedare | Biomedical & Instrumentation Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0d0d0d;
+  --ink-soft: #1a1a2e;
+  --ink-mid: #16213e;
+  --gold: #b8960c;
+  --gold-bright: #d4af37;
+  --gold-pale: rgba(184,150,12,0.12);
+  --gold-line: rgba(184,150,12,0.3);
+  --cream: #faf8f3;
+  --cream-dim: #f0ece0;
+  --slate: #8892b0;
+  --slate-light: #a8b2d8;
+  --white: #ffffff;
+  --green-accent: #0a3d2e;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--ink);
+  color:var(--cream);
+  font-family:'Outfit',sans-serif;
+  font-weight:300;
+  overflow-x:hidden;
+  line-height:1.6;
+}
+
+/* ── CURSOR GLOW ── */
+.cursor-glow{
+  width:400px;height:400px;
+  background:radial-gradient(circle,rgba(184,150,12,0.06) 0%,transparent 70%);
+  position:fixed;pointer-events:none;
+  transform:translate(-50%,-50%);z-index:0;
+  transition:all 0.1s ease;
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1.4rem 5rem;
+  background:rgba(13,13,13,0.95);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(184,150,12,0.12);
+}
+.nav-brand{
+  font-family:'Space Mono',monospace;
+  font-size:0.72rem;color:var(--gold-bright);
+  letter-spacing:0.18em;text-transform:uppercase;
+}
+.nav-links{display:flex;gap:2.5rem;list-style:none;}
+.nav-links a{
+  color:var(--slate);text-decoration:none;
+  font-size:0.8rem;font-weight:500;
+  letter-spacing:0.06em;text-transform:uppercase;
+  transition:color 0.3s;position:relative;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-4px;left:0;right:0;
+  height:1px;background:var(--gold-bright);
+  transform:scaleX(0);transition:transform 0.3s;
+}
+.nav-links a:hover{color:var(--gold-bright);}
+.nav-links a:hover::after{transform:scaleX(1);}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;
+  padding:8rem 5rem 5rem;
+  position:relative;overflow:hidden;
+}
+.hero-bg-text{
+  position:absolute;right:-2%;top:50%;
+  transform:translateY(-50%);
+  font-family:'Cormorant Garamond',serif;
+  font-size:22vw;font-weight:700;
+  color:rgba(184,150,12,0.03);
+  line-height:1;pointer-events:none;
+  user-select:none;white-space:nowrap;
+}
+.hero-left{position:relative;z-index:1;}
+.hero-tag{
+  font-family:'Space Mono',monospace;
+  font-size:0.72rem;color:var(--gold-bright);
+  letter-spacing:0.22em;text-transform:uppercase;
+  margin-bottom:1.8rem;
+  display:flex;align-items:center;gap:0.8rem;
+  opacity:0;animation:slideIn 0.9s ease 0.1s forwards;
+}
+.hero-tag::before{content:'';width:30px;height:1px;background:var(--gold-bright);}
+.hero-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3.5rem,6vw,5.5rem);
+  font-weight:700;line-height:1.0;
+  color:var(--cream);margin-bottom:0.3rem;
+  opacity:0;animation:slideIn 0.9s ease 0.3s forwards;
+}
+.hero-name-last{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3.5rem,6vw,5.5rem);
+  font-weight:700;line-height:1.0;
+  color:var(--gold-bright);
+  display:block;margin-bottom:2rem;
+  opacity:0;animation:slideIn 0.9s ease 0.5s forwards;
+}
+.hero-pillars{
+  display:flex;flex-direction:column;gap:0.6rem;
+  margin-bottom:2.5rem;
+  opacity:0;animation:slideIn 0.9s ease 0.7s forwards;
+}
+.pillar{
+  display:flex;align-items:center;gap:0.8rem;
+  font-size:0.9rem;color:var(--slate-light);font-weight:400;
+}
+.pillar-dot{
+  width:6px;height:6px;border-radius:50%;
+  background:var(--gold-bright);flex-shrink:0;
+}
+.pillar strong{color:var(--cream);font-weight:600;}
+.hero-summary{
+  font-size:0.95rem;color:var(--slate);
+  max-width:520px;line-height:1.8;margin-bottom:3rem;
+  opacity:0;animation:slideIn 0.9s ease 0.9s forwards;
+}
+.hero-cta{
+  display:flex;gap:1rem;flex-wrap:wrap;
+  opacity:0;animation:slideIn 0.9s ease 1.1s forwards;
+}
+.btn-gold{
+  padding:0.85rem 2.2rem;
+  background:var(--gold-bright);color:var(--ink);
+  font-family:'Space Mono',monospace;
+  font-size:0.75rem;letter-spacing:0.12em;
+  text-transform:uppercase;text-decoration:none;
+  font-weight:700;transition:all 0.3s;
+  border:2px solid var(--gold-bright);
+}
+.btn-gold:hover{background:transparent;color:var(--gold-bright);}
+.btn-outline{
+  padding:0.85rem 2.2rem;
+  background:transparent;color:var(--slate-light);
+  font-family:'Space Mono',monospace;
+  font-size:0.75rem;letter-spacing:0.12em;
+  text-transform:uppercase;text-decoration:none;
+  border:2px solid rgba(168,178,216,0.2);
+  transition:all 0.3s;
+}
+.btn-outline:hover{border-color:var(--gold-bright);color:var(--gold-bright);}
+
+/* HERO RIGHT — STATS CARD */
+.hero-right{
+  position:relative;z-index:1;
+  display:flex;justify-content:flex-end;
+  opacity:0;animation:fadeIn 1.2s ease 1.3s forwards;
+}
+.stats-card{
+  background:rgba(26,26,46,0.8);
+  border:1px solid var(--gold-line);
+  padding:3rem;
+  width:340px;
+  position:relative;
+}
+.stats-card::before{
+  content:'';position:absolute;
+  top:-1px;left:2rem;right:2rem;height:3px;
+  background:linear-gradient(90deg,transparent,var(--gold-bright),transparent);
+}
+.stat-row{
+  display:flex;justify-content:space-between;
+  align-items:flex-end;
+  padding:1.2rem 0;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+.stat-row:last-child{border-bottom:none;}
+.stat-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2.8rem;font-weight:700;
+  color:var(--gold-bright);line-height:1;
+}
+.stat-desc{
+  text-align:right;font-size:0.8rem;
+  color:var(--slate);line-height:1.4;max-width:140px;
+}
+.stat-desc strong{display:block;color:var(--cream);font-size:0.85rem;}
+
+/* ── SECTION COMMONS ── */
+.section{padding:7rem 5rem;max-width:1200px;margin:0 auto;}
+.section-full{padding:6rem 5rem;}
+.s-label{
+  font-family:'Space Mono',monospace;
+  font-size:0.68rem;color:var(--gold-bright);
+  letter-spacing:0.28em;text-transform:uppercase;
+  margin-bottom:0.8rem;display:flex;align-items:center;gap:0.8rem;
+}
+.s-label::before{content:'';width:20px;height:1px;background:var(--gold-bright);}
+.s-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,4vw,3.2rem);
+  font-weight:700;color:var(--cream);
+  line-height:1.15;margin-bottom:0.5rem;
+}
+.s-title em{color:var(--gold-bright);font-style:italic;}
+.gold-bar{width:50px;height:2px;background:var(--gold-bright);margin:1.5rem 0 3.5rem;}
+
+/* ── ABOUT ── */
+.about-layout{display:grid;grid-template-columns:1.3fr 1fr;gap:5rem;align-items:start;}
+.about-body p{
+  color:var(--slate);font-size:1rem;line-height:1.9;margin-bottom:1.3rem;
+}
+.about-body p strong{color:var(--cream);font-weight:600;}
+.about-body p em{color:var(--gold-bright);font-style:normal;font-weight:500;}
+
+.value-stack{display:flex;flex-direction:column;gap:0;}
+.value-item{
+  padding:1.6rem 0;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  position:relative;padding-left:1.2rem;
+}
+.value-item::before{
+  content:'';position:absolute;left:0;top:50%;
+  transform:translateY(-50%);
+  width:3px;height:0;background:var(--gold-bright);
+  transition:height 0.4s;
+}
+.value-item:hover::before{height:60%;}
+.value-title{
+  font-size:0.85rem;font-weight:600;
+  color:var(--cream);margin-bottom:0.4rem;
+  display:flex;align-items:center;gap:0.6rem;
+}
+.value-text{font-size:0.85rem;color:var(--slate);line-height:1.6;}
+
+/* ── EXPERTISE CARDS ── */
+.expertise-bg{background:rgba(22,33,62,0.35);}
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--gold-line);}
+.exp-card{
+  background:var(--ink);
+  padding:2.5rem;
+  transition:background 0.3s;
+  position:relative;overflow:hidden;
+}
+.exp-card::after{
+  content:'';position:absolute;
+  bottom:0;left:0;right:0;height:2px;
+  background:var(--gold-bright);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform 0.4s;
+}
+.exp-card:hover{background:rgba(184,150,12,0.05);}
+.exp-card:hover::after{transform:scaleX(1);}
+.exp-num{
+  font-family:'Space Mono',monospace;
+  font-size:0.65rem;color:var(--gold-bright);
+  opacity:0.5;margin-bottom:1.5rem;letter-spacing:0.1em;
+}
+.exp-icon{font-size:2rem;margin-bottom:1rem;}
+.exp-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.25rem;font-weight:700;
+  color:var(--cream);margin-bottom:0.8rem;
+}
+.exp-text{font-size:0.85rem;color:var(--slate);line-height:1.75;}
+
+/* ── CLIENTS ── */
+.clients-section{
+  background:linear-gradient(135deg,rgba(10,61,46,0.15) 0%,rgba(13,13,13,0) 60%);
+  border-top:1px solid rgba(184,150,12,0.1);
+  border-bottom:1px solid rgba(184,150,12,0.1);
+}
+.clients-intro{
+  font-size:1rem;color:var(--slate);
+  max-width:650px;line-height:1.8;margin-bottom:3rem;
+}
+.clients-intro strong{color:var(--cream);}
+.client-categories{display:grid;grid-template-columns:1fr 1fr;gap:3rem;}
+.client-cat-title{
+  font-family:'Space Mono',monospace;
+  font-size:0.7rem;color:var(--gold-bright);
+  letter-spacing:0.2em;text-transform:uppercase;
+  margin-bottom:1.5rem;padding-bottom:0.8rem;
+  border-bottom:1px solid var(--gold-line);
+}
+.client-grid{display:flex;flex-wrap:wrap;gap:0.6rem;margin-bottom:1.5rem;}
+.client-chip{
+  padding:0.45rem 1.1rem;
+  border:1px solid rgba(168,178,216,0.15);
+  font-size:0.82rem;color:var(--slate-light);
+  transition:all 0.3s;cursor:default;
+  font-weight:500;
+}
+.client-chip:hover{border-color:var(--gold-bright);color:var(--gold-bright);}
+.client-note{
+  font-size:0.8rem;color:var(--slate);
+  font-style:italic;line-height:1.6;
+}
+
+/* ── TIMELINE ── */
+.timeline-wrap{position:relative;padding-left:3rem;}
+.timeline-wrap::before{
+  content:'';position:absolute;
+  left:0;top:8px;bottom:8px;width:1px;
+  background:linear-gradient(to bottom,var(--gold-bright),rgba(184,150,12,0.1));
+}
+.t-item{position:relative;margin-bottom:4rem;}
+.t-dot{
+  position:absolute;left:-3.35rem;top:6px;
+  width:12px;height:12px;border-radius:50%;
+  background:var(--gold-bright);
+  box-shadow:0 0 0 3px rgba(184,150,12,0.2),0 0 16px rgba(184,150,12,0.4);
+}
+.t-period{
+  font-family:'Space Mono',monospace;
+  font-size:0.7rem;color:var(--gold-bright);
+  letter-spacing:0.1em;margin-bottom:0.5rem;
+}
+.t-role{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.6rem;font-weight:700;
+  color:var(--cream);margin-bottom:0.2rem;
+}
+.t-company{
+  font-size:0.9rem;color:var(--slate);
+  margin-bottom:1.2rem;font-weight:500;
+}
+.t-company span{color:var(--gold-bright);}
+.t-bullets{list-style:none;display:flex;flex-direction:column;gap:0.65rem;}
+.t-bullets li{
+  font-size:0.9rem;color:var(--slate);
+  padding-left:1.3rem;position:relative;line-height:1.65;
+}
+.t-bullets li::before{
+  content:'▸';position:absolute;left:0;
+  color:var(--gold-bright);font-size:0.72rem;top:0.25rem;
+}
+.t-bullets li strong{color:var(--cream);font-weight:600;}
+.t-tag-row{display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:1rem;}
+.t-tag{
+  padding:0.25rem 0.7rem;
+  background:var(--gold-pale);
+  border:1px solid var(--gold-line);
+  font-size:0.72rem;color:var(--gold-bright);
+  font-family:'Space Mono',monospace;
+}
+
+/* ── SKILLS ── */
+.skills-layout{display:grid;grid-template-columns:repeat(2,1fr);gap:3rem;}
+.skill-group{}
+.sg-title{
+  font-family:'Space Mono',monospace;
+  font-size:0.68rem;color:var(--gold-bright);
+  letter-spacing:0.18em;text-transform:uppercase;
+  margin-bottom:1.2rem;
+}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:0.5rem;}
+.tag{
+  padding:0.38rem 0.9rem;
+  background:rgba(168,178,216,0.06);
+  border:1px solid rgba(168,178,216,0.12);
+  font-size:0.8rem;color:var(--slate-light);
+  transition:all 0.25s;
+}
+.tag:hover{background:var(--gold-pale);border-color:var(--gold-line);color:var(--gold-bright);}
+
+/* ── EDUCATION ── */
+.edu-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;}
+.edu-block{}
+.edu-sub{
+  font-family:'Space Mono',monospace;
+  font-size:0.68rem;color:var(--gold-bright);
+  letter-spacing:0.18em;text-transform:uppercase;
+  margin-bottom:1.5rem;
+}
+.edu-entry{
+  padding:1.4rem 0;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+}
+.edu-entry:last-child{border-bottom:none;}
+.edu-deg{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.1rem;font-weight:700;color:var(--cream);margin-bottom:0.2rem;
+}
+.edu-school{font-size:0.85rem;color:var(--slate);margin-bottom:0.2rem;}
+.edu-yr{font-family:'Space Mono',monospace;font-size:0.7rem;color:var(--gold-bright);}
+
+.cert-list{list-style:none;display:flex;flex-direction:column;gap:0.9rem;}
+.cert-list li{
+  font-size:0.88rem;color:var(--slate);
+  padding-left:1.2rem;position:relative;line-height:1.55;
+}
+.cert-list li::before{
+  content:'◆';position:absolute;left:0;
+  color:var(--gold-bright);font-size:0.5rem;top:0.38rem;
+}
+
+/* ── CONTACT ── */
+.contact-wrap{
+  background:var(--ink-mid);
+  border-top:1px solid var(--gold-line);
+  text-align:center;
+  padding:6rem 5rem;
+}
+.contact-sub{
+  font-size:1rem;color:var(--slate);
+  max-width:560px;margin:1rem auto 3rem;line-height:1.8;
+}
+.contact-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;}
+.c-link{
+  display:flex;align-items:center;gap:0.6rem;
+  padding:0.9rem 1.8rem;
+  border:1px solid rgba(168,178,216,0.15);
+  color:var(--slate-light);text-decoration:none;
+  font-size:0.82rem;font-family:'Space Mono',monospace;
+  letter-spacing:0.04em;transition:all 0.3s;
+}
+.c-link:hover{border-color:var(--gold-bright);color:var(--gold-bright);}
+
+footer{
+  text-align:center;padding:1.5rem 5rem;
+  font-family:'Space Mono',monospace;
+  font-size:0.65rem;color:rgba(136,146,176,0.4);
+  letter-spacing:0.08em;
+  border-top:1px solid rgba(255,255,255,0.04);
+}
+
+/* ── ANIMATIONS ── */
+@keyframes slideIn{
+  from{opacity:0;transform:translateY(24px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeIn{
+  from{opacity:0;}to{opacity:1;}
+}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.8s ease,transform 0.8s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-delay{transition-delay:0.15s;}
+.reveal-delay2{transition-delay:0.3s;}
+
+/* ── MOBILE ── */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem;}
+  .nav-links{display:none;}
+  .hero{grid-template-columns:1fr;padding:6rem 1.5rem 3rem;gap:3rem;}
+  .hero-right{justify-content:center;}
+  .stats-card{width:100%;}
+  .section{padding:4rem 1.5rem;}
+  .section-full{padding:4rem 1.5rem;}
+  .about-layout{grid-template-columns:1fr;gap:2.5rem;}
+  .cards-grid{grid-template-columns:1fr;}
+  .client-categories{grid-template-columns:1fr;}
+  .timeline-wrap{padding-left:2rem;}
+  .skills-layout{grid-template-columns:1fr;}
+  .edu-layout{grid-template-columns:1fr;gap:2.5rem;}
+  .contact-wrap{padding:4rem 1.5rem;}
+  footer{padding:1.5rem;}
+}
+</style>
+</head>
+<body>
+
+<div class="cursor-glow" id="glow"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">Egbedokun Segun Oyedare</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#clients">Clients</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero" style="max-width:100%;">
+  <div class="hero-bg-text">ESO</div>
+  <div class="hero-left">
+    <p class="hero-tag">Lagos, Nigeria · Open to Global Opportunities</p>
+    <h1 class="hero-name">Egbedokun</h1>
+    <span class="hero-name-last">Segun Oyedare</span>
+    <div class="hero-pillars">
+      <div class="pillar"><span class="pillar-dot"></span><strong>Biomedical Engineering</strong> — Diagnostics, Clinical & Hospital Equipment</div>
+      <div class="pillar"><span class="pillar-dot"></span><strong>Analytical Instrumentation</strong> — HPLC, UV-Vis, Spectrophotometry & Laboratory Systems</div>
+      <div class="pillar"><span class="pillar-dot"></span><strong>Equipment Asset Management</strong> — Lifecycle Strategy, Uptime & Fleet Advisory</div>
+      <div class="pillar"><span class="pillar-dot"></span><strong>GMP Documentation</strong> — SOPs, Calibration Reports, Validation & Audit Records</div>
+    </div>
+    <p class="hero-summary">Senior engineer with 5+ years delivering precision instrumentation and equipment lifecycle management across healthcare, pharmaceutical, FMCG, agro-processing, and oil & gas sectors in Nigeria — trusted by leading organisations that cannot afford downtime.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-gold">Engage Me</a>
+      <a href="#clients" class="btn-outline">View Clients →</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="stats-card">
+      <div class="stat-row">
+        <div class="stat-num">5+</div>
+        <div class="stat-desc"><strong>Years of Practice</strong>Across regulated healthcare & industrial environments</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-num">20+</div>
+        <div class="stat-desc"><strong>Facilities Served</strong>FMCG, pharma, hospitals & research institutions</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-num">90%</div>
+        <div class="stat-desc"><strong>Equipment Uptime</strong>Achieved across full diagnostic fleet</div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-num">100%</div>
+        <div class="stat-desc"><strong>Fault Resolution Rate</strong>Zero escalated failures across all engagements</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="reveal">
+    <p class="s-label">Who I Am</p>
+    <h2 class="s-title">The Engineer Organisations Call<br><em>When Precision Is Non-Negotiable</em></h2>
+    <div class="gold-bar"></div>
+    <div class="about-layout">
+      <div class="about-body">
+        <p>I am a <strong>Senior Biomedical and Analytical Instrumentation Engineer</strong> with deep expertise across the full equipment lifecycle — from site assessment and installation, through calibration and preventive maintenance, to the documentation and advisory work that keeps regulated organisations audit-ready and operationally sound.</p>
+        <p>My practice spans two distinct but complementary worlds: the <strong>clinical and diagnostic environment</strong> — where the accuracy of chemistry analyzers, hematology machines, and immunoassay systems directly affects patient outcomes — and the <strong>analytical and industrial laboratory</strong> — where HPLC systems, spectrophotometers, and precision balances underpin product quality and regulatory compliance in pharmaceutical, FMCG, and manufacturing settings.</p>
+        <p>What sets me apart is not just technical capability — it is the ability to <strong>translate engineering complexity into business value</strong>. I identify ageing or underperforming assets before they become costly failures. I source replacement parts locally where others call expensive OEMs. I produce the <em>SOPs, calibration certificates, and validation records</em> that ensure organisations pass audits and maintain their operating licences.</p>
+        <p>Currently engaged across multiple client facilities through <strong>FEH Projects</strong>, I have served some of Nigeria's most recognised organisations in FMCG, pharmaceutical manufacturing, and healthcare — and I am <strong>actively open to international opportunities</strong> that demand the same standard of engineering excellence.</p>
+      </div>
+      <div class="value-stack">
+        <div class="value-item">
+          <div class="value-title">🏆 What I Bring to Every Engagement</div>
+          <div class="value-text">A commitment to zero escalated failures. Every fault I have been assigned to has been resolved — through deep diagnostics, local parts ingenuity, and a refusal to leave a client stranded.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-title">📋 Documentation That Protects You</div>
+          <div class="value-text">The SOPs, calibration records, and validation reports I produce are not administrative afterthoughts — they are the audit shield that protects your NAFDAC licence, ISO certification, and regulatory standing.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-title">📊 Asset Intelligence, Not Just Maintenance</div>
+          <div class="value-text">I advise clients on their equipment portfolio — identifying assets approaching end-of-life, flagging risks before they escalate, and helping leadership make informed investment decisions.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-title">🤝 Engineering That Builds Trust</div>
+          <div class="value-text">My clients retain me not just because I fix equipment — but because I show up prepared, communicate clearly, and consistently deliver beyond what was asked. That is what builds long-term relationships.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<div class="expertise-bg section-full" id="expertise">
+  <div class="section reveal" style="padding-top:0;padding-bottom:0;">
+    <p class="s-label">What I Deliver</p>
+    <h2 class="s-title">Four Pillars of <em>Engineering Excellence</em></h2>
+    <div class="gold-bar"></div>
+  </div>
+  <div class="cards-grid reveal reveal-delay">
+    <div class="exp-card">
+      <div class="exp-num">01</div>
+      <div class="exp-icon">🏥</div>
+      <div class="exp-title">Biomedical Engineering</div>
+      <div class="exp-text">Full lifecycle management of clinical and diagnostic equipment — chemistry analyzers, hematology machines, immunoassay systems, ECG, dental, and ophthalmic equipment. I maintain the instruments that clinicians and laboratory staff depend on every day to deliver patient care. From installation and commissioning to corrective maintenance, I ensure clinical environments operate with minimal disruption and maximum reliability.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-num">02</div>
+      <div class="exp-icon">⚗️</div>
+      <div class="exp-title">Analytical Instrumentation</div>
+      <div class="exp-text">Installation, commissioning, calibration, and servicing of high-precision laboratory instruments — HPLC systems, UV-Vis spectrophotometers, multi-parameter meters, precision balances, vacuum systems, water purification systems, Kjeldahl digestion systems, and biosafety-critical containment equipment. I understand what these instruments mean for pharmaceutical QC, food safety testing, and industrial quality assurance — and I keep them performing to specification.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-num">03</div>
+      <div class="exp-icon">📊</div>
+      <div class="exp-title">Equipment Asset Management</div>
+      <div class="exp-text">Strategic advisory on equipment portfolio health. I help organisations understand the real condition of their equipment fleet — not just what is broken today, but what is at risk of failure tomorrow. I implement structured preventive maintenance programmes, identify assets approaching end-of-life, advise on replacement timing and specifications, and help procurement teams make decisions grounded in engineering intelligence rather than guesswork.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-num">04</div>
+      <div class="exp-icon">📄</div>
+      <div class="exp-title">GMP Documentation & SOPs</div>
+      <div class="exp-text">Production of comprehensive, audit-ready technical documentation aligned with ISO 17025, GMP, GLP, and NAFDAC requirements. I develop Standard Operating Procedures, installation validation records, calibration reports with full traceability, equipment qualification dossiers, and maintenance logs. My documentation has supported clients through regulatory inspections and equipment audits — giving quality teams the paper trail they need to operate with confidence.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-num">05</div>
+      <div class="exp-icon">🔩</div>
+      <div class="exp-title">Installation & Commissioning</div>
+      <div class="exp-text">End-to-end management of equipment deployment — from pre-installation site assessment and power protection evaluation, through mechanical and electrical setup, to performance verification and user handover training. I have commissioned Thermo Scientific HPLC systems, Esco biosafety cabinets, Velp Kjeldahl systems, Siemens clinical analyzers, and a wide range of analytical and diagnostic instruments across diverse laboratory and industrial environments.</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-num">06</div>
+      <div class="exp-icon">🎓</div>
+      <div class="exp-title">Technical Training & Advisory</div>
+      <div class="exp-text">Operator training, staff capability development, and technical advisory for engineering teams and equipment users. I translate complex instrumentation into practical, actionable knowledge for end-users and junior engineers. At Bio-MedEquip Group I designed and implemented a structured training programme that measurably improved team performance and project delivery timelines — because well-trained people protect equipment as well as any maintenance schedule.</div>
+    </div>
+  </div>
+</div>
+
+<!-- CLIENTS -->
+<section class="section clients-section section-full" id="clients">
+  <div class="section reveal" style="padding-top:0;padding-bottom:0;">
+    <p class="s-label">Track Record</p>
+    <h2 class="s-title">Organisations That <em>Trust My Work</em></h2>
+    <div class="gold-bar"></div>
+    <p class="clients-intro">I have served some of Nigeria's most recognised and demanding organisations — companies where precision, compliance, and equipment reliability are not optional. Below is a selection of clients and sectors where I have delivered instrumentation engineering and asset management services.</p>
+    <div class="client-categories">
+      <div>
+        <div class="client-cat-title">FMCG & Pharmaceutical Manufacturing</div>
+        <div class="client-grid">
+          <span class="client-chip">NBC (Nigerian Bottling Company) — Multiple Branches</span>
+          <span class="client-chip">Unilever Nigeria — Ikeja</span>
+          <span class="client-chip">Unilever Nigeria — Agbara</span>
+          <span class="client-chip">Promasidor Nigeria</span>
+          <span class="client-chip">Jotna Nigeria</span>
+          <span class="client-chip">Seven-Up Bottling Company</span>
+          <span class="client-chip">Swipha Pharmaceuticals</span>
+          <span class="client-chip">May & Baker Nigeria</span>
+          <span class="client-chip">AAVA Brands</span>
+          <span class="client-chip">Betaglass</span>
+          <span class="client-chip">Ardagh Group</span>
+        </div>
+        <p class="client-note">Analytical equipment, QC laboratory instrumentation, testing equipment including gauges, calibration, and GMP-compliant documentation across manufacturing and quality control environments.</p>
+      </div>
+      <div>
+        <div class="client-cat-title">Healthcare & Diagnostics</div>
+        <div class="client-grid">
+          <span class="client-chip">Vcare Diagnostics</span>
+          <span class="client-chip">Multiple Private Hospitals</span>
+          <span class="client-chip">Public Healthcare Institutions</span>
+          <span class="client-chip">Academic & Research Laboratories</span>
+          <span class="client-chip">Diagnostic Centres — Lagos & Beyond</span>
+        </div>
+        <p class="client-note">Clinical chemistry analyzers, hematology machines, immunoassay systems, dental and ophthalmic equipment — full installation, maintenance, and uptime management across diagnostic environments.</p>
+        <br>
+        <div class="client-cat-title" style="margin-top:1.5rem;">Equipment Brands I Work With</div>
+        <div class="client-grid">
+          <span class="client-chip">Thermo Scientific</span>
+          <span class="client-chip">Siemens Healthineers</span>
+          <span class="client-chip">Esco</span>
+          <span class="client-chip">Velp Scientifica</span>
+          <span class="client-chip">Mettler Toledo</span>
+          <span class="client-chip">Hanna Instruments</span>
+          <span class="client-chip">Ohaus</span>
+          <span class="client-chip">Buck Scientific</span>
+          <span class="client-chip">Biobase</span>
+          <span class="client-chip">Jenway</span>
+          <span class="client-chip">Merck Millipore</span>
+          <span class="client-chip">Mindray</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="reveal">
+    <p class="s-label">Career History</p>
+    <h2 class="s-title">Professional <em>Experience</em></h2>
+    <div class="gold-bar"></div>
+    <div class="timeline-wrap">
+
+      <div class="t-item">
+        <div class="t-dot"></div>
+        <div class="t-period">Jan 2025 – Present</div>
+        <div class="t-role">Senior Technical Service Engineer</div>
+        <div class="t-company">FEH Projects · Lagos, Nigeria · <span>Serving multiple client facilities across Nigeria</span></div>
+        <ul class="t-bullets">
+          <li>Managed an active multi-client portfolio delivering analytical instrumentation and equipment services to leading FMCG and pharmaceutical manufacturers — including <strong>NBC branches, Unilever, Promasidor, Jotna, Seven-Up, Swipha, May & Baker, AAVA, Betaglass, and Ardagh</strong> — maintaining a 100% fault resolution rate across all engagements.</li>
+          <li>Led installation and commissioning of <strong>Thermo Scientific HPLC systems</strong> across multiple client sites; managing performance verification, system suitability testing, and operator handover to GMP standards.</li>
+          <li>Performed maintenance and repair of <strong>Esco biosafety cabinets, laminar flow cabinets, and fume hoods</strong> ensuring safe and continuous operation in regulated laboratory environments.</li>
+          <li>Installed <strong>Velp Kjeldahl digestion systems</strong> and other analytical instrumentation in compliance with OEM specifications and client quality requirements.</li>
+          <li>Resolved all equipment faults through intelligent local parts sourcing — <strong>eliminating costly OEM call-outs</strong>, reducing client repair costs, and accelerating equipment return-to-service timelines.</li>
+          <li>Initiated and delivered <strong>equipment asset management advisory services</strong> — evaluating fleet health, identifying ageing equipment, and providing replacement recommendations that directly informed client capital expenditure decisions.</li>
+          <li>Produced comprehensive <strong>technical documentation packages</strong> — SOPs, installation validation records, calibration reports, and power protection advisories — serving as critical reference material for client operations and regulatory audits.</li>
+          <li>Led and mentored junior engineers during field deployments, improving team execution quality and delivery consistency.</li>
+        </ul>
+        <div class="t-tag-row">
+          <span class="t-tag">HPLC</span><span class="t-tag">Biosafety Cabinets</span><span class="t-tag">Kjeldahl Systems</span>
+          <span class="t-tag">Asset Management</span><span class="t-tag">SOP Development</span><span class="t-tag">GMP Compliance</span>
+          <span class="t-tag">FMCG Sector</span><span class="t-tag">Pharmaceutical Sector</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-dot"></div>
+        <div class="t-period">Oct 2022 – Dec 2024</div>
+        <div class="t-role">Head of Biomedical Engineering</div>
+        <div class="t-company">Bio-MedEquip Group · Lagos, Nigeria</div>
+        <ul class="t-bullets">
+          <li><strong>Built and led the biomedical engineering service division from inception</strong> — establishing service workflows, client onboarding processes, and technical delivery standards that positioned the company as a credible provider across multiple healthcare sectors.</li>
+          <li>Delivered the full spectrum of biomedical engineering services — <strong>equipment installation, commissioning, corrective repair, and scheduled preventive maintenance</strong> — across hospital, diagnostic, and clinical environments.</li>
+          <li>Managed the technical service budget by introducing <strong>in-house fabrication of replacement parts</strong> — significantly reducing procurement costs, shortening repair timelines, and demonstrating that engineering ingenuity can replace expensive vendor dependency.</li>
+          <li>Designed and implemented a <strong>structured staff training programme</strong> that measurably improved project completion rates, technical capability, and team delivery quality across the engineering department.</li>
+          <li>Consistently delivered all technical engagements on time and within scope — <strong>maintaining a strong success rate across every client project</strong> during tenure.</li>
+          <li>Built and maintained key relationships with <strong>medical professionals, hospital procurement officers, and clinical managers</strong> — driving repeat business and expanding the client base through trust and demonstrated performance.</li>
+        </ul>
+        <div class="t-tag-row">
+          <span class="t-tag">Team Leadership</span><span class="t-tag">Division Building</span><span class="t-tag">Biomedical Equipment</span>
+          <span class="t-tag">Clinical Analyzers</span><span class="t-tag">Staff Training</span><span class="t-tag">Budget Management</span>
+          <span class="t-tag">In-house Fabrication</span><span class="t-tag">Healthcare Sector</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-dot"></div>
+        <div class="t-period">Dec 2021 – Oct 2022</div>
+        <div class="t-role">Biomedical Engineer</div>
+        <div class="t-company">Vcare Diagnostics · Lagos, Nigeria</div>
+        <ul class="t-bullets">
+          <li>Maintained <strong>90% equipment uptime</strong> across a complete diagnostic equipment fleet — managing Siemens chemistry analyzers, hematology machines, immunoassay systems, dental chairs, and ophthalmic equipment simultaneously across the facility.</li>
+          <li>Supervised <strong>equipment deployment during laboratory setup phases</strong> — coordinating directly with manufacturers, suppliers, and logistics teams to ensure on-schedule commissioning and a fully operational facility.</li>
+          <li>Managed <strong>third-party contractors</strong> for specialist repairs and installations across multiple locations — maintaining quality control, cost discipline, and delivery standards.</li>
+          <li>Optimised laboratory operations by aligning <strong>procurement, IT, and technical teams</strong> around shared maintenance scheduling systems — improving cross-departmental efficiency and equipment availability.</li>
+        </ul>
+        <div class="t-tag-row">
+          <span class="t-tag">Siemens Analyzers</span><span class="t-tag">Hematology Equipment</span><span class="t-tag">Immunoassay Systems</span>
+          <span class="t-tag">Dental Equipment</span><span class="t-tag">Ophthalmic Equipment</span><span class="t-tag">Uptime Management</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-dot"></div>
+        <div class="t-period">2016 – Dec 2021</div>
+        <div class="t-role">Instrument Technician / Engineer</div>
+        <div class="t-company">Finlab · Lagos, Nigeria</div>
+        <ul class="t-bullets">
+          <li>Installed, repaired, and maintained scientific and medical laboratory equipment across multiple regions — working with <strong>Esco, Buck Scientific, Ohaus, Biobase, and Jenway</strong> instruments in private, public, and parastatal institutions.</li>
+          <li><strong>Single-handedly executed analytical instrumentation installations</strong> across multiple departments and institutions — managing site assessment, power requirements, equipment setup, calibration, and user handover from start to finish.</li>
+          <li>Built strong, lasting client relationships through consistent field engagement and post-installation training — <strong>contributing to long-term customer retention</strong> and repeat business for the organisation.</li>
+        </ul>
+        <div class="t-tag-row">
+          <span class="t-tag">Esco Equipment</span><span class="t-tag">Ohaus Balances</span><span class="t-tag">Scientific Instruments</span>
+          <span class="t-tag">Multi-region Deployment</span><span class="t-tag">User Training</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<div style="background:rgba(22,33,62,0.3);border-top:1px solid rgba(184,150,12,0.08);border-bottom:1px solid rgba(184,150,12,0.08);">
+<section class="section" id="skills">
+  <div class="reveal">
+    <p class="s-label">Technical Profile</p>
+    <h2 class="s-title">Skills & <em>Competencies</em></h2>
+    <div class="gold-bar"></div>
+    <div class="skills-layout">
+      <div class="skill-group">
+        <div class="sg-title">Analytical Laboratory Equipment</div>
+        <div class="tag-cloud">
+          <span class="tag">HPLC Systems</span><span class="tag">UV-Vis Spectrophotometers</span>
+          <span class="tag">Multi-Parameter Meters</span><span class="tag">Analytical Balances</span>
+          <span class="tag">Weighing Balances</span><span class="tag">Vacuum Pumps</span>
+          <span class="tag">Water Purification Systems</span><span class="tag">Ultrasonic Waterbaths</span>
+          <span class="tag">Kjeldahl Digestion Systems</span><span class="tag">Centrifuges</span>
+          <span class="tag">Incubators & Ovens</span><span class="tag">Testing Gauges</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-title">Biomedical & Clinical Equipment</div>
+        <div class="tag-cloud">
+          <span class="tag">Chemistry Analyzers</span><span class="tag">Hematology Machines</span>
+          <span class="tag">Immunoassay Systems</span><span class="tag">ECG Machines</span>
+          <span class="tag">Dental Equipment</span><span class="tag">Ophthalmic Equipment</span>
+          <span class="tag">Biosafety Cabinets</span><span class="tag">Laminar Flow Cabinets</span>
+          <span class="tag">Fume Hoods</span><span class="tag">Pacemaker Systems</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-title">Core Engineering Competencies</div>
+        <div class="tag-cloud">
+          <span class="tag">Installation & Commissioning</span>
+          <span class="tag">Calibration & Validation</span>
+          <span class="tag">Preventive Maintenance</span>
+          <span class="tag">Corrective Maintenance</span>
+          <span class="tag">Equipment Asset Management</span>
+          <span class="tag">System Suitability Testing</span>
+          <span class="tag">SOP Development</span>
+          <span class="tag">Technical Training</span>
+          <span class="tag">Local Parts Sourcing</span>
+          <span class="tag">Vendor Management</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-title">Standards, Compliance & Other Skills</div>
+        <div class="tag-cloud">
+          <span class="tag">ISO 17025</span><span class="tag">GMP / GLP</span>
+          <span class="tag">NAFDAC Guidelines</span><span class="tag">OIML R111</span>
+          <span class="tag">USP System Suitability</span><span class="tag">NIST Standards</span>
+          <span class="tag">IT Project Management</span>
+          <span class="tag">AI & Data Analytics (IBM)</span>
+          <span class="tag">Procurement & Logistics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <div class="reveal">
+    <p class="s-label">Credentials</p>
+    <h2 class="s-title">Education & <em>Certifications</em></h2>
+    <div class="gold-bar"></div>
+    <div class="edu-layout">
+      <div class="edu-block">
+        <div class="edu-sub">Academic Qualifications</div>
+        <div class="edu-entry">
+          <div class="edu-deg">PGD in Biomedical Engineering</div>
+          <div class="edu-school">University of Lagos</div>
+          <div class="edu-yr">2024</div>
+        </div>
+        <div class="edu-entry">
+          <div class="edu-deg">HND in Physics / Electronics</div>
+          <div class="edu-school">Lagos State Polytechnic</div>
+          <div class="edu-yr">2016 – 2018</div>
+        </div>
+        <div class="edu-entry">
+          <div class="edu-deg">ND in Science Laboratory Technology</div>
+          <div class="edu-school">Lagos State Polytechnic</div>
+          <div class="edu-yr">2011 – 2013</div>
+        </div>
+      </div>
+      <div class="edu-block">
+        <div class="edu-sub">Certifications & Professional Memberships</div>
+        <ul class="cert-list">
+          <li>Pacemaker Implant & Follow-up Programming — <strong>Medtronic</strong> (April 2024)</li>
+          <li>Dimension EXL 200 Integrated Chemistry System — <strong>Siemens Healthineers</strong></li>
+          <li>Member, International Association of Engineers — <strong>IAENG</strong> (Feb 2023)</li>
+          <li>Member, Society of Biomedical Engineers</li>
+          <li>IT Project Management (Diploma) — ScholarsInt'l Institute of Technology (2020)</li>
+          <li>Artificial Intelligence & Data Science — <strong>IBM</strong> (2020)</li>
+          <li>Procurement & Logistics Certification — DisasterReady (2020)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact-wrap" id="contact">
+  <p class="s-label" style="justify-content:center;">Let's Work Together</p>
+  <h2 class="s-title" style="margin-bottom:0.5rem;">Ready for Your <em>Next Challenge</em></h2>
+  <p class="contact-sub">Whether you are a CEO evaluating your equipment strategy, an engineer looking to collaborate, or an organisation that needs reliable instrumentation expertise — I would be glad to connect.</p>
+  <div class="contact-links">
+    <a href="mailto:segunegbedokun@gmail.com" class="c-link">✉ segunegbedokun@gmail.com</a>
+    <a href="https://linkedin.com/in/segun-oyedare-egbedokun" target="_blank" class="c-link">🔗 LinkedIn — Segun Oyedare Egbedokun</a>
+    <a href="tel:+2349053660584" class="c-link">📞 +234 905 366 0584</a>
+  </div>
+</div>
+
+<footer>
+  © 2026 · Egbedokun Segun Oyedare · Senior Biomedical & Analytical Instrumentation Engineer · Lagos, Nigeria
+</footer>
+
+<script>
+// Cursor glow
+const glow = document.getElementById('glow');
+document.addEventListener('mousemove', e => {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top = e.clientY + 'px';
+});
+
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.08 });
+reveals.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
